@@ -1,0 +1,68 @@
+import { Quote } from '@/lib/types'
+
+export const initialQuotes: Quote[] = [
+  {
+    id: 'q1',
+    quoteNumber: 'QTE-2026-0001',
+    clientName: 'Thabo Mokoena',
+    clientEmail: 'thabo.m@email.com',
+    clientPhone: '+27 82 123 4567',
+    items: [
+      { description: 'Foundation excavation', quantity: 1, unitPrice: 45000 },
+      {
+        description: 'Concrete pouring and finishing',
+        quantity: 1,
+        unitPrice: 35000,
+      },
+      { description: 'Steel reinforcement', quantity: 1, unitPrice: 28000 },
+    ],
+    subtotal: 108000,
+    tax: 16200,
+    total: 124200,
+    status: 'sent',
+    notes: 'Quote for commercial building foundation',
+    createdAt: '2026-06-01',
+    validUntil: '2026-07-01',
+  },
+  {
+    id: 'q2',
+    quoteNumber: 'QTE-2026-0002',
+    clientName: 'Lerato Dlamini',
+    clientEmail: 'lerato.d@email.com',
+    clientPhone: '+27 72 987 6543',
+    items: [
+      { description: 'Road rehabilitation (per km)', quantity: 5, unitPrice: 120000 },
+      { description: 'Drainage installation', quantity: 1, unitPrice: 65000 },
+    ],
+    subtotal: 665000,
+    tax: 99750,
+    total: 764750,
+    status: 'draft',
+    notes: 'Quote for road rehabilitation project',
+    createdAt: '2026-06-05',
+    validUntil: '2026-07-05',
+  },
+  {
+    id: 'q3',
+    quoteNumber: 'QTE-2026-0003',
+    clientName: 'Mike Brown',
+    clientEmail: 'mike.b@email.com',
+    clientPhone: '+27 84 567 8901',
+    items: [
+      {
+        description: 'Industrial building renovation',
+        quantity: 1,
+        unitPrice: 250000,
+      },
+      { description: 'Structural upgrades', quantity: 1, unitPrice: 85000 },
+      { description: 'Project management fee', quantity: 1, unitPrice: 35000 },
+    ],
+    subtotal: 370000,
+    tax: 55500,
+    total: 425500,
+    status: 'accepted',
+    notes: 'Quote for industrial building renovation',
+    createdAt: '2026-06-08',
+    validUntil: '2026-07-08',
+  },
+]
